@@ -1,6 +1,4 @@
-state_checkpoints_dir: file:///Users/isachoi/Desktop/Chainbase/manuscript-core/flink/runner/src/main/resources/checkpoint
-state_savepoints_dir: file:///Users/isachoi/Desktop/Chainbase/manuscript-core/flink/runner/src/main/resources/savepoint
-name: demo
+name: ethereum_onchain_trades
 specVersion: v0.1.0
 parallelism: 1
 
@@ -133,7 +131,7 @@ sinks:
     table: onchain_trades
     primary_key: block_timestamp,transaction_hash,from_address,to_address,token_address,usd_value
     config:
-      host: localhost
+      host: postgres
       port: 5432
       username: postgres
-      password: 123456
+      password: postgres
