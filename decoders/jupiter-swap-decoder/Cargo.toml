@@ -1,5 +1,5 @@
 [package]
-name = "carbon-jupiter-swap-decoder"
+name = "jupiter-swap-decoder"
 version = "0.9.1"
 description = "Jupiter Swap Decoder"
 license = { workspace = true }
