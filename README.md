@@ -266,10 +266,10 @@ Here are some of the planned improvements:
                 </a>
             </td>
             <td align="center">
-                <a href="https://github.com/nebkoo">
-                    <img src="https://avatars.githubusercontent.com/u/46592476?v=4" width="100;" alt="nebkoo"/>
+                <a href="https://github.com/prodev357">
+                    <img src="https://avatars.githubusercontent.com/u/42475654?v=4" width="100;" alt="prodev357"/>
                     <br />
-                    <sub><b>nebkoo</b></sub>
+                    <sub><b>Christopher Gore</b></sub>
                 </a>
             </td>
 		</tr>
